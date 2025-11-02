@@ -1,0 +1,2 @@
+PythonAnywhere - https://your-username.pythonanywhere.com/
+(Replace with your hosting link after deployment)
